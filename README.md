@@ -28,6 +28,8 @@ Open http://localhost:4200. The database is created automatically. On Windows Po
 API
 All paths except /api/auth/** need the header Authorization: Bearer <token>. POST /api/auth/register and /api/auth/login take {"username", "password"}.
 
+
+
 Method	Path	Purpose
 GET, POST	/api/products	search, create
 PUT, DELETE	/api/products/{id}	update, soft delete
